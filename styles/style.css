@@ -1,0 +1,54 @@
+@import url(./header.css);
+
+:root {
+    --color-dark: #1E1E1E;
+    --color-white: #FFFFFF;
+    --color-white-40: rgba(255, 255, 255, 0.4);
+    --color-white-20: rgba(255, 255, 255, 0.2);
+    --color-primary: #FF4646;
+    --color-primary-10: rgba(255, 70, 70, 0.1);
+    --color-purple: #4361FF;
+    --color-pink: #FF43F7;
+    --color-green: #06A44F;
+}
+
+/*плавный переход по ссылкам в навигации*/
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--color-dark);
+    color: var(--color-dark);
+    text-transform: uppercase;
+    font-family: 'Montserrat-SemiBold', 'san-serif';
+}
+
+body.active {
+    overflow: hidden;
+}
+
+.wrapper {
+    max-width: 1440px;
+    padding-left: 82px;
+    padding-right: 82px;
+    margin: 0 auto;
+}
+
+.logo {
+    width: 141px;
+    height: 40px;
+    padding: 8px 20px;
+}
+
+.logo__title {
+    font-size: 0.75rem;
+    line-height: 1.3rem;
+    letter-spacing: 0.05rem;
+}
+
+.logo a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}

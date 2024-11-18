@@ -1,0 +1,34 @@
+.header {
+    font-family: 'Montserrat-SemiBold';
+}
+
+.header__wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    background: var(--color-white);
+}
+
+
+
+.header__wrapper a {
+    position: relative;
+}
+
+
+.navigation {
+    display: flex;
+    width: 376px;
+    justify-content: space-between;
+    padding-bottom: 2px;
+}
+
+
+.navigation__item {
+    font-size: 0.75rem;
+    line-height: 1.3rem;
+    letter-spacing: 0.05rem;
+    padding: 8px 20px;
+}
