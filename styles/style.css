@@ -2,6 +2,7 @@
 @import url(./hero.css);
 @import url(./about.css);
 @import url(./slider.css);
+@import url(./best.css);
 
 :root {
     --color-dark: #1E1E1E;
@@ -13,6 +14,7 @@
     --color-purple: #4361FF;
     --color-pink: #FF43F7;
     --color-green: #06A44F;
+    --color-gray: #ECF3F8;
 }
 
 /*плавный переход по ссылкам в навигации*/
@@ -81,7 +83,8 @@ body.active {
     letter-spacing: 0.05em;
     text-transform: none;
 }
-.header2{
+
+.header2 {
     font-family: 'Montserrat-SemiBold';
     font-size: 1.5rem;
     line-height: 1.5em;
