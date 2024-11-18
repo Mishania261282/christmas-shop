@@ -1,5 +1,6 @@
 @import url(./header.css);
 @import url(./hero.css);
+@import url(./about.css);
 
 :root {
     --color-dark: #1E1E1E;
@@ -18,7 +19,7 @@ html {
     scroll-behavior: smooth;
 }
 
-body {
+body {    
     background-color: var(--color-dark);
     color: var(--color-dark);
     font-family: 'Montserrat-SemiBold', 'san-serif';
@@ -29,8 +30,26 @@ body.active {
     overflow: hidden;
 }
 
+.header {
+    width: 1440px;
+    margin: 0 auto;
+}
+
+.main {
+    width: 1440px;
+    margin: 0 auto;
+}
+
+.footer {
+    width: 1440px;
+    margin: 0 auto;
+}
+
+.main__wrapper {
+    background: var(--color-white);
+}
+
 .wrapper {
-    max-width: 1440px;
     padding-left: 82px;
     padding-right: 82px;
     margin: 0 auto;

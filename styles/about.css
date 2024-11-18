@@ -1,0 +1,56 @@
+.about{
+    background: url(../assets/images/About.png);
+}
+.about__wrapper {
+    display: flex;
+    justify-content: center;
+    padding: 60px 0px;
+}
+
+.about__container {
+    width: 1276px;
+    height: 528px;
+    display: flex;
+    background: var(--color-white);
+    border-radius: 20px;
+}
+
+.container__left {
+    width: 638px;
+    padding: 100px 152px 100px 60px;
+}
+
+.container-inner__content {
+    padding: 60px 0px;
+}
+
+.about__caption {
+    padding-bottom: 20px;
+    font-family: 'Allura';
+    font-size: 1.5rem;
+    line-height: 1em;
+    letter-spacing: 0.05em;
+    text-transform: none;
+    color: var(--color-primary);
+}
+
+.about__header {
+    padding-bottom: 20px;
+    font-family: 'Montserrat-SemiBold';
+    font-size: 1.5rem;
+    line-height: 1.5em;
+    letter-spacing: 0.18em;
+}
+
+.about__paragraph {
+    font-family: 'Montserrat';
+    font-size: 1rem;
+    line-height: 1.48em;
+    text-transform: none;
+}
+
+.container__right {}
+
+.container-right__image {
+    border-radius: 20px;
+}
