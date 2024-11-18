@@ -70,8 +70,6 @@
     color: var(--color-dark);
 }
 
-
-
 .card__image {
     height: 230px;
     transition: all 0.2s;

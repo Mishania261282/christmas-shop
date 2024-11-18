@@ -27,13 +27,3 @@
     letter-spacing: 0.18em;
 }
 
-.hero__submit {
-    padding: 20px 32px;
-    background-color: var(--color-dark);
-    border-radius: 20px;
-    font-size: 0.75rem;
-    line-height: 1.3em;
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
-    color: var(--color-white);
-}

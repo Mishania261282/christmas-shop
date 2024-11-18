@@ -1,0 +1,24 @@
+.CTA__wrapper {
+    display: flex;
+    justify-content: center;
+    padding: 120px 0px;
+    background: url(../assets/images/CTA.png);
+}
+
+.CTA__container {
+    display: flex;
+    flex-direction: column;
+    height: 420px;    
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 0px 46px 0px;
+    text-align: center;
+    color: var(--color-white);
+}
+
+.CTA__header {
+   
+}
+.CTA__caption {
+    
+}
