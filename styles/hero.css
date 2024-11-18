@@ -1,0 +1,43 @@
+.hero__wrapper {
+    display: flex;
+    justify-content: center;
+    padding: 60px 0px;
+    background: url(../assets/images/Hero.png);
+}
+
+.hero__container {
+    display: flex;
+    flex-direction: column;
+    height: 404px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 0px;
+    text-align: center;
+    color: var(--color-white);
+}
+
+.hero__caption {
+    font-family: 'Allura';
+    font-size: 1.5rem;
+    line-height: 1em;
+    letter-spacing: 0.05rem;
+    text-transform: none;
+}
+
+.hero__header {
+    font-family: 'Montserrat-SemiBold';
+    font-size: 2rem;
+    line-height: 1.5em;
+    letter-spacing: 0.18em;
+}
+
+.hero__submit {
+    padding: 20px 32px;
+    background-color: var(--color-dark);
+    border-radius: 20px;
+    font-size: 0.75rem;
+    line-height: 1.3em;
+    letter-spacing: 0.05rem;
+    text-transform: uppercase;
+    color: var(--color-white);
+}

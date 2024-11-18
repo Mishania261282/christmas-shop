@@ -1,4 +1,5 @@
 @import url(./header.css);
+@import url(./hero.css);
 
 :root {
     --color-dark: #1E1E1E;
@@ -20,8 +21,8 @@ html {
 body {
     background-color: var(--color-dark);
     color: var(--color-dark);
-    text-transform: uppercase;
     font-family: 'Montserrat-SemiBold', 'san-serif';
+    text-transform: uppercase;
 }
 
 body.active {
@@ -43,7 +44,7 @@ body.active {
 
 .logo__title {
     font-size: 0.75rem;
-    line-height: 1.3rem;
+    line-height: 1.3em;
     letter-spacing: 0.05rem;
 }
 

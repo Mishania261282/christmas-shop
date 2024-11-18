@@ -11,8 +11,6 @@
     background: var(--color-white);
 }
 
-
-
 .header__wrapper a {
     position: relative;
 }
@@ -28,7 +26,7 @@
 
 .navigation__item {
     font-size: 0.75rem;
-    line-height: 1.3rem;
+    line-height: 1.3em;
     letter-spacing: 0.05rem;
     padding: 8px 20px;
 }
