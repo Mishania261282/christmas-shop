@@ -25,21 +25,12 @@
 }
 
 .about__caption {
-    padding-bottom: 20px;
-    font-family: 'Allura';
-    font-size: 1.5rem;
-    line-height: 1em;
-    letter-spacing: 0.05em;
-    text-transform: none;
+    padding-bottom: 20px;   
     color: var(--color-primary);
 }
 
 .about__header {
-    padding-bottom: 20px;
-    font-family: 'Montserrat-SemiBold';
-    font-size: 1.5rem;
-    line-height: 1.5em;
-    letter-spacing: 0.18em;
+    padding-bottom: 20px;    
 }
 
 .about__paragraph {

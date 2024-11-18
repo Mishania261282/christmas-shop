@@ -1,6 +1,7 @@
 @import url(./header.css);
 @import url(./hero.css);
 @import url(./about.css);
+@import url(./slider.css);
 
 :root {
     --color-dark: #1E1E1E;
@@ -19,7 +20,7 @@ html {
     scroll-behavior: smooth;
 }
 
-body {    
+body {
     background-color: var(--color-dark);
     color: var(--color-dark);
     font-family: 'Montserrat-SemiBold', 'san-serif';
@@ -71,4 +72,19 @@ body.active {
     display: flex;
     justify-content: space-between;
     align-items: center;
+}
+
+.caption {
+    font-family: 'Allura';
+    font-size: 1.5rem;
+    line-height: 1em;
+    letter-spacing: 0.05em;
+    text-transform: none;
+}
+.header2{
+    font-family: 'Montserrat-SemiBold';
+    font-size: 1.5rem;
+    line-height: 1.5em;
+    letter-spacing: 0.18em;
+    word-spacing: -0.1em;
 }
