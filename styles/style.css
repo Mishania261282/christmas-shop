@@ -5,6 +5,7 @@
 @import url(./best.css);
 @import url(./CTA.css);
 @import url(./footer.css);
+@import url(../gifts/gifts.css);
 
 :root {
     --color-dark: #1E1E1E;
@@ -103,4 +104,20 @@ body.active {
     letter-spacing: 0.05em;
     text-transform: uppercase;
     color: var(--color-white);
+}
+
+button {
+    cursor: pointer;
+}
+
+.card .card__text{
+    transition: 0.5s;
+}
+
+.card:hover {
+    cursor: pointer;
+
+    & .card__text {
+        color: var(--color-primary);
+    }
 }
