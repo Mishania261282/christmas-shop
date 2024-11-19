@@ -4,6 +4,7 @@
 @import url(./slider.css);
 @import url(./best.css);
 @import url(./CTA.css);
+@import url(./footer.css);
 
 :root {
     --color-dark: #1E1E1E;

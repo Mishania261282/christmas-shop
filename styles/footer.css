@@ -1,0 +1,84 @@
+.footer {
+    font-family: 'Montserrat-SemiBold';
+}
+
+.footer__wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 68px;
+    padding-bottom: 60px;
+    background: var(--color-white);
+}
+
+.footer__container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    height: 376px;
+}
+
+.footer__activity {
+    display: flex;
+    justify-content: space-between;
+}
+
+.activity__card {
+    width: 417.33px;
+    height: 204px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0px;
+    background: var(--color-gray);
+    border-radius: 20px;
+}
+
+.activity__image {}
+
+.activity__header {
+    font-family: 'Montserrat-SemiBold';
+    font-size: 1.5rem;
+    line-height: 1.52em;
+    letter-spacing: 0.16em;
+    /* word-spacing: -0.1em; */
+}
+
+.activity__text {
+    font-family: 'Montserrat-SemiBold';
+    font-size: 1rem;
+    line-height: 1.52em;
+    letter-spacing: 0.08em;
+}
+
+.footer__relation {
+    height: 112px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.social-icons {
+    width: 196px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.icon {
+    height: 40px;
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer__copyright {
+    font-family: 'Montserrat';
+    font-size: 1rem;
+    line-height: 1.48em;
+    text-transform: none;
+}
+

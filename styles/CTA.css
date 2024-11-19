@@ -3,13 +3,14 @@
     justify-content: center;
     padding: 120px 0px;
     background: url(../assets/images/CTA.png);
+    border-radius: 0 0 20px 20px;
 }
 
 .CTA__container {
     display: flex;
     flex-direction: column;
     height: 420px;    
-    justify-content: space-between;
+    /* justify-content: space-between; */
     align-items: center;
     padding: 60px 0px 46px 0px;
     text-align: center;
@@ -17,8 +18,11 @@
 }
 
 .CTA__header {
-   
+   padding-bottom: 20px;
 }
 .CTA__caption {
-    
+    padding-bottom: 10px;
+}
+.button-CTA{
+    padding-bottom: 20px;
 }
