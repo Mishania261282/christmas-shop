@@ -10,7 +10,9 @@
     padding-bottom: 60px;
     background: var(--color-white);
 }
-
+.footer__wrapper-gifts{
+    padding-top: 52px;
+}
 .footer__container {
     display: flex;
     flex-direction: column;
