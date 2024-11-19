@@ -116,6 +116,9 @@
     background: var(--color-white-20);
     color: var(--color-white);
 }
+.tab_active:hover {
+    cursor: auto;
+}
 
 .tab__text {
     font-size: 0.75rem;
