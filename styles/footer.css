@@ -80,6 +80,13 @@
     display: flex;
     justify-content: center;
     align-items: center;
+    color: #181C29;
+    transition: all 0.5s;
+}
+
+.icon:hover a svg{
+    /* background-color: black; */
+    color: var(--color-primary);
 }
 
 .footer__copyright {

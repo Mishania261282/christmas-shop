@@ -44,18 +44,25 @@
     width: 56px;
     height: 56px;
     border-radius: 20px;
+    color: var(--color-white);
     border: var(--color-white) solid 1px;
+}
+
+.slider__button:hover {
+    cursor: pointer;    
+    color: var(--color-primary);
+    background: var(--color-white);
 }
 
 .slider__button_prev {
     margin-right: 20px;
-    background: url(../assets/icons/arrow-left.svg) no-repeat center;
+    background: no-repeat center;
     opacity: 0.4;
     transition: all 0.2s;
 }
 
 .slider__button_next {
-    background: url(../assets/icons/arrow-right.svg) no-repeat center;
+    background: no-repeat center;
     transition: all 0.2s;
 }
 
