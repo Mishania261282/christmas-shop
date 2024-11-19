@@ -24,4 +24,20 @@
     line-height: 1.3em;
     letter-spacing: 0.05rem;
     padding: 8px 20px;
+    border-radius: 20px;
+    transition: all 0.5s;
+}
+.navigation__item.inactive{
+    pointer-events: none;
+}
+.navigation__item:hover {
+    cursor: pointer;
+    background: var(--color-link);
+}
+.navigation__item a {
+    transition: all 0.5s;
+}
+
+.navigation__item:hover a {
+    color: var(--color-primary);
 }
