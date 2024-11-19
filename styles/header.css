@@ -23,16 +23,21 @@
     font-size: 0.75rem;
     line-height: 1.3em;
     letter-spacing: 0.05rem;
-    padding: 8px 20px;
-    border-radius: 20px;
+    padding: 12px 20px;
+    border-radius: 12px;
     transition: all 0.5s;
 }
 .navigation__item.inactive{
-    pointer-events: none;
+    background: var(--color-primary-10);
+    color: var(--color-primary);
 }
+.navigation__item.inactive:hover{     
+    cursor: auto;
+}
+
 .navigation__item:hover {
     cursor: pointer;
-    background: var(--color-link);
+    background: var(--color-primary-10);
 }
 .navigation__item a {
     transition: all 0.5s;
