@@ -1,0 +1,76 @@
+/*burger*/
+
+.burger {
+    display: none;
+    position: relative;
+    width: 40px;
+    height: 40px;    
+    cursor: pointer;
+}
+
+.burger__line {
+    display: inline-block;
+    position: absolute;
+    width: 20px;
+    height: 1.5px;
+    left: 0;
+    transform: translateY(-50%);
+    background-color: var(--color-text-dark, #403F3D);
+}
+
+.burger__line_first {
+    opacity: 1;
+    left: 50%;
+    transform: translate(-50%);
+    top: 16px;
+    transition: 1s;
+}
+
+.burger_active .burger__line_first {
+    opacity: 0;
+}
+
+.burger__line_second {
+    opacity: 1;
+    left: 50%;
+    transform: translate(-50%);
+    top: 24px;
+    transition: 1s;
+}
+
+.burger_active .burger__line_second {
+    opacity: 0;
+}
+
+.burger__line_third {
+    opacity: 0;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%);
+    transition: 1s;
+}
+
+.burger_active .burger__line_third {
+    opacity: 1;
+    transform: translate(-50%) rotate(45deg);
+}
+
+.burger__line_four {
+    opacity: 0;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%);
+    transition: 1s;
+}
+
+.burger_active .burger__line_four {
+    opacity: 1;
+    transform: translate(-50%) rotate(-45deg);
+}
+
+@media screen and (max-width: 768px) {
+    .burger {
+        display: block;
+        z-index: 5;
+    }
+}

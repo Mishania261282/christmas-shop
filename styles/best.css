@@ -1,11 +1,12 @@
 .best {
-    background: url(../assets/images/Best.png);
+    background: url(../assets/images/Best.png) center;
     color: var(--color-white);
 }
 
 .best__wrapper {
     display: flex;
     flex-direction: column;
+    align-items: center;
     padding: 60px 0px;
 }
 
@@ -22,12 +23,10 @@
     margin-bottom: 12px;
 }
 
-.best__header {}
-
-.images__wrapper {
+.images-container__wrapper {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 10px;
+    gap: 12px;
 }
 
 .card {
@@ -73,4 +72,14 @@
 .card__image {
     height: 230px;
     transition: all 0.2s;
+}
+@media screen and (max-width:1300px){   
+    .images-container__wrapper {        
+        grid-template-columns: repeat(2, 310px);        
+    }
+}
+@media screen and (max-width:768px){    
+    .images-container__wrapper {        
+        grid-template-columns: repeat(2, 310px);        
+    }
 }

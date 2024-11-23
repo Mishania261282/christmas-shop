@@ -1,4 +1,5 @@
 @import url(./header.css);
+@import url(./burger.css);
 @import url(./hero.css);
 @import url(./about.css);
 @import url(./slider.css);
@@ -38,17 +39,17 @@ body.active {
 }
 
 .header {
-    width: 1440px;
+    max-width: 1440px;
     margin: 0 auto;
 }
 
 .main {
-    width: 1440px;
+    max-width: 1440px;
     margin: 0 auto;
 }
 
 .footer {
-    width: 1440px;
+    max-width: 1440px;
     margin: 0 auto;
 }
 
@@ -60,24 +61,6 @@ body.active {
     padding-left: 82px;
     padding-right: 82px;
     margin: 0 auto;
-}
-
-.logo {
-    width: 141px;
-    height: 40px;
-    padding: 8px 20px;
-}
-
-.logo__title {
-    font-size: 0.75rem;
-    line-height: 1.3em;
-    letter-spacing: 0.05rem;
-}
-
-.logo a {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
 }
 
 .caption {
@@ -102,21 +85,19 @@ button.submit {
     border-radius: 20px;
     font-size: 0.75rem;
     line-height: 1.3em;
-    letter-spacing: 0.05em;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--color-white);
     transition: all 2s;
 }
+
 button.submit:hover {
     background-color: var(--color-white);
     color: var(--color-dark);
     cursor: pointer;
 }
 
-button {
-}
-
-.card .card__text{
+.card .card__text {
     transition: 0.5s;
 }
 
@@ -125,5 +106,29 @@ button {
 
     & .card__text {
         color: var(--color-primary);
+    }
+}
+
+@media screen and (max-width: 1120px) {
+
+    .wrapper {
+        padding-left: 40px;
+        padding-right: 40px;
+    }
+}
+
+@media screen and (max-width: 980px) {
+
+    .wrapper {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    .wrapper {
+        padding-left: 8px;
+        padding-right: 8px;
     }
 }
