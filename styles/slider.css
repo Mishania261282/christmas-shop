@@ -46,12 +46,6 @@
     border: var(--color-white) solid 1px;
 }
 
-.slider__button:hover {
-    cursor: pointer;    
-    color: var(--color-primary);
-    background: var(--color-white);
-}
-
 .slider__button_prev {
     margin-right: 20px;
     background: no-repeat center;
@@ -95,3 +89,10 @@
     border-radius: 20px;
 }
 
+@media (hover: hover) {
+    .slider__button:hover {
+        cursor: pointer;
+        color: var(--color-primary);
+        background: var(--color-white);
+    }
+}

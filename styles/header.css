@@ -49,20 +49,9 @@
     background: var(--color-primary-10);
     color: var(--color-primary);
 }
-.navigation__item.inactive:hover{     
-    cursor: auto;
-}
 
-.navigation__item:hover {
-    cursor: pointer;
-    background: var(--color-primary-10);
-}
 .navigation__item a {
     transition: all 0.5s;
-}
-
-.navigation__item:hover a {
-    color: var(--color-primary);
 }
 
 @media screen and (max-width: 768px) {   
@@ -104,4 +93,18 @@
         font-size: 32px;
         line-height: 40px;
     }     
+}
+
+@media (hover: hover) {
+    .navigation__item.inactive:hover{     
+        cursor: auto;
+    }
+    
+    .navigation__item:hover {
+        cursor: pointer;
+        background: var(--color-primary-10);
+    }
+    .navigation__item:hover a {
+        color: var(--color-primary);
+    }
 }

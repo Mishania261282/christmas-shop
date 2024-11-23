@@ -47,7 +47,7 @@ body.active {
     font-family: 'Montserrat-SemiBold';
     font-size: 1.5rem;
     line-height: 1.52em;
-    letter-spacing: 0.16em;    
+    letter-spacing: 0.16em;
 }
 
 .main {
@@ -90,22 +90,8 @@ button.submit {
     transition: all 2s;
 }
 
-button.submit:hover {
-    background-color: var(--color-white);
-    color: var(--color-dark);
-    cursor: pointer;
-}
-
 .card .card__text {
     transition: 0.5s;
-}
-
-.card:hover {
-    cursor: pointer;
-
-    & .card__text {
-        color: var(--color-primary);
-    }
 }
 
 @media screen and (max-width: 1120px) {
@@ -129,5 +115,20 @@ button.submit:hover {
     .wrapper {
         padding-left: 8px;
         padding-right: 8px;
+    }
+}
+
+@media (hover: hover) {
+    .card:hover {
+        cursor: pointer;
+
+        & .card__text {
+            color: var(--color-primary);
+        }
+    }
+    button.submit:hover {
+        background-color: var(--color-white);
+        color: var(--color-dark);
+        cursor: pointer;
     }
 }

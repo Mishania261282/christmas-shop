@@ -43,11 +43,6 @@
 .activity__card{
     transition: 0.5s;
 }
-.activity__card:hover {
-    cursor: pointer;
-    color: var(--color-primary);
-
-}
 
 .activity__header {
     font-family: 'Montserrat-SemiBold';
@@ -88,16 +83,14 @@
     transition: all 0.5s;
 }
 
-.icon:hover a svg{
-    /* background-color: black; */
-    color: var(--color-primary);
-}
-
 .footer__copyright {
     font-family: 'Montserrat';
     font-size: 1rem;
     line-height: 1.48em;
     text-transform: none;
+}
+.footer__caption a {
+    transition: all 0.7s;
 }
 @media screen and (max-width:1300px){    
     .footer__activity {        
@@ -126,5 +119,15 @@
         height: 100%;
     }     
 }
-@media screen and (max-width:768px){
+@media (hover: hover) {
+    .activity__card:hover {
+        cursor: pointer;
+        color: var(--color-primary);    
+    }
+    .icon:hover a svg{        
+        color: var(--color-primary);
+    }
+    .footer__caption a:hover {
+        color: var(--color-primary);
+    }
 }

@@ -106,18 +106,9 @@
     transition: all 0.6s;
 }
 
-.tab:hover {
-    cursor: pointer;
-    background: var(--color-white-20);
-    color: var(--color-white);
-}
-
 .tab_active {
     background: var(--color-white-20);
     color: var(--color-white);
-}
-.tab_active:hover {
-    cursor: auto;
 }
 
 .tab__text {
@@ -166,4 +157,17 @@
         max-width: 354px;
     }
 }
-
+/*
+Если стили наведения для элемента обозначены внутри этого медиазапроса,
+ то они не будут применяться на сенсорных устройствах.
+*/
+@media (hover: hover) {
+    .tab:hover {
+        cursor: pointer;
+        background: var(--color-white-20);
+        color: var(--color-white);
+    }
+    .tab_active:hover {
+        cursor: auto;
+    }
+}
