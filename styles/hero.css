@@ -30,3 +30,12 @@
         background: url(../assets/images/size768px/Hero.png) center;
     }
 }
+
+@media screen and (max-width: 380px) {
+    .hero__wrapper {
+        background: url(../assets/images/size380px/Hero.png) center;
+    }
+    .hero__container {        
+        height: 452px;        
+    }
+}

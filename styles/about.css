@@ -40,11 +40,13 @@
     text-transform: none;
 }
 
-.container__right {}
+.container__right {
+    height: 528px;    
+}
 
 .container-right__image {
     max-width: 100%;
-    height: 528px;    
+    height: 528px;       
     border-radius: 20px;
     object-fit: cover;
 }
@@ -75,5 +77,18 @@
     .container-right__image {    
         width: 376px;
         height: 528px;        
+    }
+}
+@media screen and (max-width: 660px) {
+    .about__container { 
+        height: 100%;        
+        grid-template-columns: repeat(1,1fr);        
+    }
+    .container__left {    
+        padding: 60px 20px;
+    }
+    .container-inner__content {
+        width: 324px;
+        padding: 0px 0px;
     }
 }

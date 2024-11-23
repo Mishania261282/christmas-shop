@@ -23,7 +23,7 @@
 }
 
 .footer__activity {
-    padding-top: 8px;
+    padding-top: 7px;
     display: flex;
     gap: 12px;    
     justify-content: space-between;
@@ -112,9 +112,8 @@
     .footer__container {        
         height: 100%;
     }
-    .footer__activity {
-        padding-top: 8px;
-        padding-bottom: 60px;        
+    .footer__activity {        
+        padding-bottom: 62px;        
         flex-direction: column;
         gap: 12px;
         

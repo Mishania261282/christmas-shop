@@ -43,6 +43,13 @@ body.active {
     margin: 0 auto;
 }
 
+.header2 {
+    font-family: 'Montserrat-SemiBold';
+    font-size: 1.5rem;
+    line-height: 1.52em;
+    letter-spacing: 0.16em;    
+}
+
 .main {
     max-width: 1440px;
     margin: 0 auto;
@@ -69,14 +76,6 @@ body.active {
     line-height: 1em;
     letter-spacing: 0.05em;
     text-transform: none;
-}
-
-.header2 {
-    font-family: 'Montserrat-SemiBold';
-    font-size: 1.5rem;
-    line-height: 1.5em;
-    letter-spacing: 0.18em;
-    word-spacing: -0.1em;
 }
 
 button.submit {
