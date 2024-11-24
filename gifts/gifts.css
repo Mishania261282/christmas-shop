@@ -151,7 +151,7 @@
         padding: 12px 8px;
     }
     .gifts {       
-        background: url(../assets/images/size380px/Gifts.png) center;        
+        background: url(../assets/images/size380px/Gifts.png) center no-repeat;        
     }
     .gifts__header{
         max-width: 354px;
