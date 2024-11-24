@@ -38,72 +38,87 @@
 
 
 .navigation__item {
+    padding: 12px 20px;
     font-size: 0.75rem;
     line-height: 1.3em;
     letter-spacing: 0.05rem;
-    padding: 12px 20px;
     border-radius: 12px;
-    transition: all 0.5s;
+    transition: hover 0.5s;
 }
-.navigation__item.inactive{
+
+.navigation__item.inactive {
     background: var(--color-primary-10);
     color: var(--color-primary);
 }
 
 .navigation__item a {
-    transition: all 0.5s;
+    transition: hover 0.5s;
 }
 
-@media screen and (max-width: 768px) {   
-    .logo{
+@media screen and (max-width: 768px) {
+    .logo {
         position: relative;
         z-index: 2;
-    }    
-   
+    }
+
     .header__navigation {
-        display: none;
-        /* position: fixed;
+        /* display: none; */
+        position: fixed;
         top: 0;
         bottom: 0;
         left: 0;
         right: 0;
-        background-color: var(--color-wrapper);
+        background-color: var(--color-white);
         z-index: 1;
         transform: translateX(100%);
-        transition:all  1s; */
+        transition: transform 1s;
     }
+
     .header__navigation.active {
         transform: translateX(0);
-    }    
+    }
 
-    .navigation { 
-        margin-top: 160px;              
+    .navigation {
+        width: 100%;
+        height: 100%;
         flex-direction: column;
         justify-content: center;
-        align-items: center;        
+        align-items: center;
+        padding-top: 68px;
     }
+
+    .navigation__item {
+        padding: 12px 20px;
+        margin-bottom: 8px;
+        font-size: 1.5rem;
+        line-height: 1.52em;
+        letter-spacing: 0.16em;
+    }
+
     .navigation__item:last-child {
-        padding-bottom: 0px;
+        margin-bottom: 0px;
     }
-    
-    .navigation__item {   
-        padding: 0;    
-        padding-bottom: 60px;
-        text-align: left;
-        font-size: 32px;
-        line-height: 40px;
-    }     
+
+    .navigation__item a {}
+}
+
+@media screen and (max-width: 380px) {
+
+    .navigation {
+        padding-top: 130px;
+    }
 }
 
 @media (hover: hover) {
-    .navigation__item.inactive:hover{     
+    .navigation__item.inactive:hover {
         cursor: auto;
     }
-    
+
     .navigation__item:hover {
         cursor: pointer;
         background: var(--color-primary-10);
     }
+
     .navigation__item:hover a {
         color: var(--color-primary);
     }
