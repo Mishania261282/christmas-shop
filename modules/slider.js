@@ -35,6 +35,7 @@ export default class Slider {
   }
   // Перелистывает слайд вперед
   nextSlide() {
+    this.sliderCount++;
     if (this.sliderCount === this.sliderCountMax) {
       this.next.classList.add("slider__button_disable");
       this.next.disabled = true;

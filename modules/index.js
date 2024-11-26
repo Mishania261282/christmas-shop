@@ -19,4 +19,7 @@ sliderInstance.showSlide();
 burger();
 
 // Адаптивность слайдера
-window.addEventListener("resize", sliderInstance.showSlide);
+window.addEventListener(
+  "resize",
+  sliderInstance.showSlide.bind(sliderInstance)
+);
