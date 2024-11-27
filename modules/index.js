@@ -1,5 +1,6 @@
 import burger from "./burger.js";
 import Slider from "./slider.js";
+import Timer from "./timer.js";
 
 const sliderInstance = new Slider();
 
@@ -15,6 +16,7 @@ sliderInstance.prev.addEventListener(
 );
 
 sliderInstance.showSlide();
+
 //запускаем функцию burger(),для того чтобы бургер заработал.
 burger();
 
@@ -23,3 +25,8 @@ window.addEventListener(
   "resize",
   sliderInstance.showSlide.bind(sliderInstance)
 );
+
+//запускаю счётчик обратного времени до New Year
+const time = new Timer();
+
+setInterval(time.timeCounter.bind(time), 1000);

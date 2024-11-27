@@ -37,13 +37,13 @@
     background: var(--color-white-40);
 }
 
-.timer-item {
+.timer__item {
     position: relative;
     height: 52px;
     font-family: 'Montserrat-SemiBold';
 }
 
-.timer-item::after {
+.timer__item::after {
     content: "";
     position: absolute;
     top: 27%;
@@ -54,17 +54,17 @@
     display: block;
 }
 
-.timer-item:last-child::after {
+.timer__item:last-child::after {
     width: 0;
 }
 
-.timer-item__number {
+.timer__number {
     font-size: 1.5rem;
     line-height: 1.52em;
     letter-spacing: 0.16em;
 }
 
-.timer-item__text {
+.timer__text {
     font-size: 0.75rem;
     line-height: 1.3em;
     letter-spacing: 0.05em;
