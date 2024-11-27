@@ -1,29 +1,15 @@
+import getData from "./getData.js";
+
 //получил контейнер в который буду вставлять карточки
 let container = document.querySelector(".images-container__wrapper");
-
-// const cards = container.children;
-// const cardsArray = [...cards];
-// console.log(cardsArray);
 
 export default async function getBestGifts(tab) {
   try {
     container.textContent = "";
     let max;
-    const url = "../assets/data/data.json";
-    //присваиваем имя нашему запросу fetch()
-    let response = fetch(url);
-    //получаем результат нашего запроса с сервера API
-    let result = await response;
-    if (!result.ok) {
-      throw Error(result.status + " - too many request");
-    }
-    console.log(result.statusText);
-    //обрабатываем полученные данные в читаемый формат json()
-    let data = await result.json();
-    if (data.total === 0) {
-      alert("По вашему запросу ничего не найдено.");
-    }
 
+    const data = await getData();
+    
     //выводим полученные 4 картинки на экран
     const array = [];
     max = data.length;
@@ -49,7 +35,9 @@ export default async function getBestGifts(tab) {
       class="card__image"
     >
     <div class="card__description">
-      <h3 class="card__caption card__caption_${card.category.slice(4).toLowerCase()}">${card.category}</h3>
+      <h3 class="card__caption card__caption_${card.category
+        .slice(4)
+        .toLowerCase()}">${card.category}</h3>
       <h4 class="card__text">${card.name}</h4>
     </div>
   </div>`;

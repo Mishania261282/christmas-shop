@@ -3,6 +3,7 @@ import Slider from "./slider.js";
 import Timer from "./timer.js";
 import getBestGifts from "./bestGifts.js";
 
+
 const sliderInstance = new Slider();
 
 // Кнопки листания слайдов вперед и назад (привязка к экзэмпляру sliderInstance иначе теряется контекст)
@@ -34,3 +35,4 @@ setInterval(time.timeCounter.bind(time), 1000);
 
 //запускаем функцию,чтобы получить 4 рандомных подарка на страницу index.html
 getBestGifts();
+

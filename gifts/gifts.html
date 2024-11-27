@@ -47,6 +47,7 @@
       <main class="main">
         <div class="main__wrapper">
       <!-- end Header -->
+      <!-- start Gifts -->
       <section id="gifts" class="gifts">
         <div class="gifts__wrapper wrapper">
           <div class="gifts__description">            
@@ -55,28 +56,28 @@
                 harmony, and <br>
                 inner strength
             </h2>
-            <ul class="offer__tabs">
-                <li data-tab="1" class="tab tab_passive">                   
-                    <h4 class="tab__text">
+            <div class="gifts__tabs">
+                <button data-tab="1" class="tab tab_active" disabled>                   
+                    <span class="tab__text">
                         All
-                    </h4>
-                </li>
-                <li data-tab="2" class="tab tab_passive">                    
-                    <h4 class="tab__text">
+                    </span>
+                </button>
+                <button data-tab="2" class="tab">                    
+                    <span class="tab__text">
                         for work
-                    </h4>
-                </li>
-                <li data-tab="3" class="tab tab_passive">                    
-                    <h4 class="tab__text">
+                    </span>
+                </button>
+                <button data-tab="3" class="tab">                    
+                    <span class="tab__text">
                         for health
-                    </h4>
-                </li>
-                <li data-tab="4" class="tab tab_passive">                    
-                    <h4 class="tab__text">
+                    </span>
+                </button>
+                <button data-tab="4" class="tab">                    
+                    <span class="tab__text">
                         for harmony
-                    </h4>
-                </li>
-            </ul>
+                    </span>
+                </button>
+            </div>
           </div>
           <div class="gifts__images images">
             <div class="images__wrapper">
@@ -128,7 +129,6 @@
                   <h4 class="card__text">Shortcut Cheater</h4>
                 </div>
               </div>
-              <!-- start Header -->
               <div class="images__card card">
                 <img
                   src="../assets/images/health.png"
@@ -177,7 +177,6 @@
                   <h4 class="card__text">Error Laugher</h4>
                 </div>
               </div>
-              <!-- start Header -->
               <div class="images__card card">
                 <img
                   src="../assets/images/health.png"
@@ -230,8 +229,10 @@
           </div>
         </div>
       </section>
+      <!-- end Gifts -->
       </div>
       </main>
+      <!-- start Footer -->
       <footer class="footer">
         <div class="footer__wrapper-gifts wrapper">
           <div class="footer__container">
@@ -366,6 +367,8 @@
           </div>
         </div>
       </footer>
-      <script src="../modules/index.js" type="module"></script>
+      <!-- end Footer -->
+      
+      <script src="../modules/gifts.js" type="module"></script>
 </body>
 </html>

@@ -1,8 +1,9 @@
 .gifts {
     max-width: 1440px;
     margin: 0 auto;
-    background: url(../assets/images/Gifts.png) center;
+    background: var(--color-primary) url(../assets/images/Gifts.png) no-repeat;
     color: var(--color-white);
+    border-radius: 20px;
 }
 
 .gifts__wrapper {
@@ -86,7 +87,7 @@
     transition: all 0.2s;
 }
 
-.offer__tabs {
+.gifts__tabs {
     width: 474px;
     display: flex;
     justify-content: space-between;
@@ -133,7 +134,7 @@
 
 @media screen and (max-width:768px){
     .gifts {       
-        background: url(../assets/images/size768px/Gifts.png) center;        
+        background: var(--color-primary) url(../assets/images/size768px/Gifts.png) no-repeat;        
     }
     .gifts__wrapper {        
         padding-bottom: 63px;       
@@ -150,11 +151,14 @@
         display: inline-flex;
         padding: 12px 8px;
     }
-    .gifts {       
-        background: url(../assets/images/size380px/Gifts.png) center no-repeat;        
-    }
     .gifts__header{
         max-width: 354px;
+    }
+}
+
+@media screen and (max-width:380px){
+    .gifts {       
+        background: var(--color-primary) url(../assets/images/size380px/Gifts.png) no-repeat;        
     }
 }
 /*

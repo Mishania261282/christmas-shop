@@ -1,0 +1,6 @@
+import burger from "./burger.js";
+import getTabs from "./tabs.js";
+//запускаем функцию burger(),для того чтобы бургер заработал.
+burger();
+//активируем табы переключения подарков
+getTabs();
