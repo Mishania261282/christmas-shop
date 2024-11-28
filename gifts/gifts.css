@@ -120,47 +120,83 @@
     color: var(--color-white);
 }
 
-@media screen and (max-width:1300px){
-    .images__wrapper {        
-        grid-template-columns: repeat(3, 310px);        
+.scroll-button {
+    display: none;
+    position: fixed;    
+    right: 10px;
+    bottom: 10px;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    color: var(--color-primary);
+    border: var(--color-primary) solid 1px;
+    transition: all 0.5s;
+}
+
+.scroll-button_visible {
+    display: block;
+}
+
+@media (hover: hover) {
+    .scroll-button:hover {
+        cursor: pointer;
+        color: var(--color-white);
+        background: var(--color-primary);
+        border: var(--color-white) solid 2px;
     }
 }
 
-@media screen and (max-width:980px){
-    .images__wrapper {        
-        grid-template-columns: repeat(2, 310px);        
+.scroll-button:active {    
+    background: var(--color-primary-10);    
+}
+
+@media screen and (max-width:1300px) {
+    .images__wrapper {
+        grid-template-columns: repeat(3, 310px);
     }
 }
 
-@media screen and (max-width:768px){
-    .gifts {       
-        background: var(--color-primary) url(../assets/images/size768px/Gifts.png) no-repeat;        
-    }
-    .gifts__wrapper {        
-        padding-bottom: 63px;       
+@media screen and (max-width:980px) {
+    .images__wrapper {
+        grid-template-columns: repeat(2, 310px);
     }
 }
-@media screen and (max-width:648px){
-    .images__wrapper {        
-        grid-template-columns: repeat(1, 310px);        
+
+@media screen and (max-width:768px) {
+    .gifts {
+        background: var(--color-primary) url(../assets/images/size768px/Gifts.png) no-repeat;
     }
-    .offer__tabs {
-        width: 354px;        
+
+    .gifts__wrapper {
+        padding-bottom: 63px;
     }
+}
+
+@media screen and (max-width:648px) {
+    .images__wrapper {
+        grid-template-columns: repeat(1, 310px);
+    }
+
+    .gifts__tabs {
+        width: 354px;
+    }
+
     .tab {
         display: inline-flex;
         padding: 12px 8px;
     }
-    .gifts__header{
+
+    .gifts__header {
         max-width: 354px;
     }
 }
 
-@media screen and (max-width:380px){
-    .gifts {       
-        background: var(--color-primary) url(../assets/images/size380px/Gifts.png) no-repeat;        
+@media screen and (max-width:380px) {
+    .gifts {
+        background: var(--color-primary) url(../assets/images/size380px/Gifts.png) no-repeat;
     }
 }
+
 /*
 Если стили наведения для элемента обозначены внутри этого медиазапроса,
  то они не будут применяться на сенсорных устройствах.
@@ -171,6 +207,7 @@
         background: var(--color-white-20);
         color: var(--color-white);
     }
+
     .tab_active:hover {
         cursor: auto;
     }

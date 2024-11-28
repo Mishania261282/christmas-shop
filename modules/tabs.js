@@ -2,10 +2,6 @@ import getData from "./getData.js";
 //получил контейнер в который буду вставлять карточки
 let container = document.querySelector(".images__wrapper");
 
-// const cards = container.children;
-// const cardsArray = [...cards];
-// console.log(cardsArray);
-
 export default async function activeTabs(tab) {
   try {
     const data = await getData();
