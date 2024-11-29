@@ -1,33 +1,16 @@
 import getData from "./getData.js";
+import outputCards from "./outputCards.js";
+
 //получил контейнер в который буду вставлять карточки
 let container = document.querySelector(".images__wrapper");
 
-export default async function activeTabs(tab) {
+export default async function activeTabs() {
   try {
     const data = await getData();
     let result;
     container.textContent = "";
-    entryCategory(data);
-
-    //функция выводит массив карточек
-
-    function entryCategory(array) {
-      array.forEach((card) => {
-        container.innerHTML += ` <div class="images-container__card card">
-        <img
-          src="../assets/images/${card.category.slice(4).toLowerCase()}.png"
-          alt="image1"
-          class="card__image"
-        >
-        <div class="card__description">
-          <h3 class="card__caption card__caption_${card.category
-            .slice(4)
-            .toLowerCase()}">${card.category}</h3>
-          <h4 class="card__text">${card.name}</h4>
-        </div>
-      </div>`;
-      });
-    }
+    //по умолчанию активный tab All, поэтому вывожу по дефолту все карточки на экран
+    outputCards(data, container);
 
     //получил массив табов tabs
     const tabsContainer = document.querySelector(".gifts__tabs");
@@ -49,26 +32,26 @@ export default async function activeTabs(tab) {
           switch (tabTarget) {
             case 1:
               container.textContent = "";
-              entryCategory(data);
+              outputCards(data, container);
               break;
             case 2:
-              container.textContent = "";              
+              container.textContent = "";
               result = data.filter(({ category }) => category === "For Work");
-              entryCategory(result);
+              outputCards(result, container);
               break;
             case 3:
               container.textContent = "";
               result = data.filter((item) => {
                 return item.category === "For Health";
               });
-              entryCategory(result);
+              outputCards(result, container);
               break;
             case 4:
               container.textContent = "";
               result = data.filter(
                 ({ category }) => category === "For Harmony"
               );
-              entryCategory(result);
+              outputCards(result);
               break;
             default:
               break;

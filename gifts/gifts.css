@@ -42,51 +42,6 @@
     gap: 12px;
 }
 
-.card {
-    width: 310px;
-    height: 342px;
-    background: var(--color-gray);
-    border-radius: 20px;
-}
-
-.card__description {
-    height: 110px;
-    padding: 0px 20px;
-    background: var(--color-white);
-    border-radius: 20px;
-}
-
-.card__caption {
-    padding: 18px 0px 8px 0px;
-    font-size: 0.75rem;
-    line-height: 1.3em;
-    letter-spacing: 0.05rem;
-}
-
-.card__caption_work {
-    color: var(--color-purple);
-}
-
-.card__caption_health {
-    color: var(--color-green);
-}
-
-.card__caption_harmony {
-    color: var(--color-pink);
-}
-
-.card__text {
-    font-size: 1rem;
-    line-height: 1.52em;
-    letter-spacing: 0.08rem;
-    color: var(--color-dark);
-}
-
-.card__image {
-    height: 230px;
-    transition: all 0.2s;
-}
-
 .gifts__tabs {
     width: 474px;
     display: flex;

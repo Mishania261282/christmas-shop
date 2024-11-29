@@ -13,9 +13,9 @@
     --color-white: #FFFFFF;
     --color-white-40: rgba(255, 255, 255, 0.4);
     --color-white-20: rgba(255, 255, 255, 0.2);
-    --color-primary: rgb(255, 70, 70);
+    --color-primary: #ff4646;
     --color-link: rgba(250, 173, 244, 0.1);
-    --color-primary-10: rgba(255, 70, 70, 0.1);
+    --color-primary-10: #ff46461a;
     --color-purple: #4361FF;
     --color-pink: #FF43F7;
     --color-green: #06A44F;
@@ -89,9 +89,181 @@ button.submit {
     color: var(--color-white);
     transition: all 2s;
 }
+/*описание карточки,которая присутствует на главной так и на страничке gifts*/
+.card {
+    width: 310px;
+    height: 342px;
+    background: var(--color-gray);
+    border-radius: 20px;
+}
+
+.card__image {
+    height: 230px;    
+}
+
+.card__description {
+    height: 110px;
+    padding: 0px 20px;
+    background: var(--color-white);
+    border-radius: 20px;
+}
+
+.card__caption {
+    padding: 18px 0px 8px 0px;
+    font-size: 0.75rem;
+    line-height: 1.3em;
+    letter-spacing: 0.05rem;
+}
+
+.card__caption_work {
+    color: var(--color-purple);
+}
+
+.card__caption_health {
+    color: var(--color-green);
+}
+
+.card__caption_harmony {
+    color: var(--color-pink);
+}
+
+.card__text {
+    font-size: 1rem;
+    line-height: 1.52em;
+    letter-spacing: 0.08rem;
+    color: var(--color-dark);
+}
 
 .card .card__text {
     transition: 0.5s;
+}
+
+/* стили модального окна desktop */
+.modal-window {
+    display: none;
+    position: fixed;
+    top: 0;
+    height: 100vh;
+    left: 0;
+    width: 100vw;
+    background-color: rgb(10, 1, 1, 0.7);
+    animation: opacity;
+    z-index: 10;
+}
+
+.modal-window.active {
+    display: block;
+    animation: opacity 0.8s forwards;
+}
+
+@keyframes opacity {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 100%;
+    }
+}
+.modal-card {
+    position: relative;    
+    max-width: 400px;
+    /* height: 514px; */
+    text-align: center;
+    background: var(--color-gray);
+    border-radius: 20px;    
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.modal-card__wrapper{
+    position: relative;
+}
+
+.modal-card__image {
+    height: 230px;    
+}
+
+.card-text{
+    text-align: left;
+}
+
+.description-card {
+    /* height: 110px; */
+    /* display: flex;
+    flex-direction: column; */
+    padding: 20px 20px;
+    background: var(--color-white);
+    border-radius: 20px;
+    text-align: left;    
+}
+
+.card-text{
+    padding-bottom: 18px;
+}
+
+.card-text__category {
+    padding: 18px 0px 8px 0px;
+    font-size: 0.75rem;
+    line-height: 1.3em;
+    letter-spacing: 0.05rem;
+}
+
+.card-text__category_work {
+    color: var(--color-purple);
+}
+
+.card-text__category_health {
+    color: var(--color-green);
+}
+
+.card-text__category_harmony {
+    color: var(--color-pink);
+}
+
+.card-text__name {
+    padding-bottom: 8px;
+    font-size: 1rem;
+    line-height: 1.52em;
+    letter-spacing: 0.08rem;
+    color: var(--color-dark);
+}
+
+.card-text__description {
+    font-family: 'Montserrat';
+    font-size: 1rem;
+    line-height: 1.48em;    
+    color: var(--color-dark);
+    text-transform: none;
+}
+
+.powers{
+    font-family: 'Montserrat';
+    font-size: 1rem;
+    line-height: 1.48em;    
+    color: var(--color-dark);
+    text-transform: none;
+}
+
+.powers__power{
+    display: flex;
+}
+.power__name{
+    margin-right: auto;
+}
+.power__points{
+    margin-right: 15px;
+}
+.modal-button-close {
+    position: absolute;
+    top:10px;
+    right: 10px;
+    display: flex;    
+    padding: 10px;    
+    justify-content: center;
+    align-items: center;    
+    cursor: pointer;
 }
 
 @media screen and (max-width: 1120px) {
@@ -123,6 +295,13 @@ button.submit {
         cursor: pointer;
 
         & .card__text {
+            color: var(--color-primary);
+        }
+    }
+    .modal-card:hover {
+        cursor: pointer;
+
+        & .card-text__name {
             color: var(--color-primary);
         }
     }
