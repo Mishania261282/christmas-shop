@@ -10,7 +10,7 @@ export default async function activeTabs(url) {
     let result;
     container.textContent = "";
     //по умолчанию активный tab All, поэтому вывожу по дефолту все карточки на экран
-    outputCards(data, container);
+    outputCards(data, container, "../assets");
 
     //получил массив табов tabs
     const tabsContainer = document.querySelector(".gifts__tabs");
@@ -32,26 +32,26 @@ export default async function activeTabs(url) {
           switch (tabTarget) {
             case 1:
               container.textContent = "";
-              outputCards(data, container);
+              outputCards(data, container, "../assets");
               break;
             case 2:
               container.textContent = "";
               result = data.filter(({ category }) => category === "For Work");
-              outputCards(result, container);
+              outputCards(result, container, "../assets");
               break;
             case 3:
               container.textContent = "";
               result = data.filter((item) => {
                 return item.category === "For Health";
               });
-              outputCards(result, container);
+              outputCards(result, container, "../assets");
               break;
             case 4:
               container.textContent = "";
               result = data.filter(
                 ({ category }) => category === "For Harmony"
               );
-              outputCards(result, container);
+              outputCards(result, container, "../assets");
               break;
             default:
               break;

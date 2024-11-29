@@ -28,7 +28,7 @@ export default async function getBestGifts(url) {
     }
     //выводим 4 рандомные карточки на экран главной странички
     getRandomCards();
-    outputCards(array, container);
+    outputCards(array, container,"./assets");
   } catch (error) {
     alert(error);
   }

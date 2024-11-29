@@ -1,11 +1,11 @@
 import stars from "./stars.js";
 
-export default function outputCards(data, container) {
+export default function outputCards(data, container,path) {
   data.forEach((dataCard) => {
     container.innerHTML += ` <div class="images-container__card card">
         <div class="card__image-container">
           <img
-            src="../assets/images/${dataCard.category
+            src="${path}/images/${dataCard.category
               .slice(4)
               .toLowerCase()}.png"
             alt="image1"
