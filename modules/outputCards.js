@@ -3,7 +3,7 @@ import stars from "./stars.js";
 export default function outputCards(data, container) {
   data.forEach((dataCard) => {
     container.innerHTML += ` <div class="images-container__card card">
-        <div class="card__image">
+        <div class="card__image-container">
           <img
             src="../assets/images/${dataCard.category
               .slice(4)
@@ -26,7 +26,7 @@ export default function outputCards(data, container) {
   let cards = [...container.children];
 
   cards.forEach((card, item) => {
-    let imgCard = card.querySelector(".card__image").innerHTML;    
+    let imgCard = card.querySelector(".card__image-container").innerHTML;    
     let modal = "";
 
     if (data[item].category === "For Work") {
@@ -51,7 +51,9 @@ export default function outputCards(data, container) {
 
       modal = ` <div class="modal__card modal-card">
         <div class="modal-card__wrapper">
-          ${imgCard}
+          <div class="card__image-container">
+            ${imgCard}
+          </div>
           <div class="modal-card__description-card description-card">
             <div class="description-card__card-text card-text">
               <h4 class="card-text__category card-text__category_${data[
@@ -98,7 +100,7 @@ export default function outputCards(data, container) {
           </div>
         </div>
         <button class="modal-button-close">
-          <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg width="40" height="40" viewBox="0 0 40 40" fill="#ECF3F8" xmlns="http://www.w3.org/2000/svg">
             <path d="M30 10L10 30" stroke="#181C29" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
             <path d="M10 10L30 30" stroke="#181C29" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
