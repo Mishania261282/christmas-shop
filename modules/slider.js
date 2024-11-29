@@ -21,7 +21,7 @@ export default class Slider {
 
     //https://habr.com/ru/articles/509258/  размеры окон
 
-    window.screen.availWidth >= 768
+    window.screen.availWidth > 768
       ? (this.sliderCountMax = 3)
       : (this.sliderCountMax = 6);
     this.slideWidth =

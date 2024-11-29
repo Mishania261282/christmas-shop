@@ -51,7 +51,7 @@ export default async function activeTabs() {
               result = data.filter(
                 ({ category }) => category === "For Harmony"
               );
-              outputCards(result);
+              outputCards(result, container);
               break;
             default:
               break;

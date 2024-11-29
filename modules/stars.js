@@ -1,6 +1,5 @@
 import star from "./star.js";
-export default function stars(length) {
-  console.log(length);
+export default function stars(length) {  
   let result = "";
   let counter = 0;
 
