@@ -4,12 +4,12 @@ import outputCards from "./outputCards.js";
 //получил контейнер в который буду вставлять карточки
 let container = document.querySelector(".images-container__wrapper");
 
-export default async function getBestGifts(tab) {
+export default async function getBestGifts(url) {
   try {
     container.textContent = "";
     let max;
 
-    const data = await getData();
+    const data = await getData(url);
 
     //выводим полученные 4 картинки на экран
     const array = [];

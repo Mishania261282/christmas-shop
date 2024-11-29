@@ -1,6 +1,5 @@
-export default async function getData() {
+export default async function getData(url) {
     try {      
-      const url = "../assets/data/data.json";
       //присваиваем имя нашему запросу fetch()
       let response = fetch(url);
       //получаем результат нашего запроса с сервера API

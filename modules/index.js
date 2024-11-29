@@ -34,5 +34,5 @@ const time = new Timer();
 setInterval(time.timeCounter.bind(time), 1000);
 
 //запускаем функцию,чтобы получить 4 рандомных подарка на страницу index.html
-getBestGifts();
+getBestGifts("./assets/data/data.json");
 

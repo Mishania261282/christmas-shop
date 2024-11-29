@@ -4,9 +4,9 @@ import outputCards from "./outputCards.js";
 //получил контейнер в который буду вставлять карточки
 let container = document.querySelector(".images__wrapper");
 
-export default async function activeTabs() {
+export default async function activeTabs(url) {
   try {
-    const data = await getData();
+    const data = await getData(url);
     let result;
     container.textContent = "";
     //по умолчанию активный tab All, поэтому вывожу по дефолту все карточки на экран
