@@ -23,7 +23,7 @@ export default class Timer {
     let dif = this.newYear - Date.now();
 
     let d = Math.floor(dif / 1000 / 60 / 60 / 24);
-    let h = Math.floor((dif / 1000 / 60 / 60) % 24);
+    let h = Math.floor((dif / 1000 / 60 / 60) % 24 + 3);
     let m = Math.floor((dif / 1000 / 60) % 60);
     let s = Math.floor((dif / 1000) % 60);
 
