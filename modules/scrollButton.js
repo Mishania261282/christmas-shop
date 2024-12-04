@@ -1,6 +1,7 @@
 // кнопка скролл появляется при ширине экрана 768px и уже и при прокрутке скролла на 300px вниз
 
 export default function scrollButton(params) {
+  window.addEventListener("scroll", trackScroll);
   window.addEventListener("resize", trackResize);
 }
 function trackResize() {
@@ -16,29 +17,36 @@ function trackResize() {
   // обработчик на скролл окна
   window.addEventListener("scroll", trackScroll);
   // обработчик на нажатии
-  scrollButton.addEventListener("click", goTop);
+  scrollButton.addEventListener("click", goTop); 
 
-  function trackScroll() {
-    // невидимая за пределами экрана, прокрученная по высоте вверху часть страницы
-    const scrolled = window.pageYOffset;
-   
-    // если прокрутили скролл на 400px вниз
-    if (scrolled >= 300 && window.innerWidth <= 768) {
-      // кнопка появляется
-      scrollButton.classList.add("scroll-button_visible");
-    } else {
-      // иначе исчезает
-      scrollButton.classList.remove("scroll-button_visible");
-    }
+  
+}
+
+function trackScroll() {
+  const scrollButton = document.querySelector(".scroll-button");
+  
+  // невидимая за пределами экрана, прокрученная по высоте вверху часть страницы
+  const scrolled = window.pageYOffset;
+ 
+  // если прокрутили скролл на 400px вниз
+  if (scrolled >= 300 && window.innerWidth <= 768) {
+    // кнопка появляется
+    scrollButton.classList.add("scroll-button_visible");
+  } else {
+    // иначе исчезает
+    scrollButton.classList.remove("scroll-button_visible");
   }
 
-  function goTop() {
-    // пока не вернулись в начало страницы
-    if (window.pageYOffset > 0) {
-      // скроллим наверх
-      window.scrollBy(0, -20000); // второй аргумент - скорость
-      setTimeout(goTop, 0); // входим в рекурсию
-    }
+  // обработчик на нажатии
+  scrollButton.addEventListener("click", goTop); 
+}
+
+function goTop() {
+  // пока не вернулись в начало страницы
+  if (window.pageYOffset > 0) {
+    // скроллим наверх
+    window.scrollBy(0, -20000); // второй аргумент - скорость
+    setTimeout(goTop, 0); // входим в рекурсию
   }
 }
 
