@@ -7,6 +7,16 @@ export default function burger() {
     navigation.classList.toggle("active");
     document.body.classList.toggle("active");
   });
+
+  
+    window.addEventListener("resize", function (params) {
+      if (window.innerWidth > 768) {
+        document.body.classList.remove("active");
+      } else if (window.innerWidth <= 768 & burger.matches(".burger_active")){
+        document.body.classList.add("active");
+      }
+    });
+  
   /**при нажатии на линки в бургер меню-меню уезжает,а линк перемещает тебя по якорю */
   const burgerLinks = document.querySelectorAll(".navigation__item a");
   for (let link of burgerLinks) {
